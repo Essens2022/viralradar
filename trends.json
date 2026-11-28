@@ -1,69 +1,6 @@
 {
-  "updatedAt": "2026-11-28T16:59:07.071743+00:00",
-  "items": [
-    {
-      "name": "drone de combat",
-      "region": "Franța",
-      "geo": "FR",
-      "traffic": "200+",
-      "published": "Sat, 28 Nov 2026 08:30:00 -0800",
-      "source": "Google Trends RSS",
-      "url": "https://trends.google.com/trending/rss?geo=FR",
-      "trendThumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDX1NK4d3A5YQH9_369iGbcGCq5jdOs9fYociukqQh5xM9ZNizcs2N8B4RRR8",
-      "trafficType": "approximate_trending_searches",
-      "news": [
-        {
-          "title": "NATO’s Drone Wingmen: USAFE Prepares for Allied CCAs - MiGFlug",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWQwblA0MVBmcU1Nb0lUMERFR2gtSlVaenJsNGVzVnkwSkZnWDJxMzI5QXlORXdtR2hCUncwTGZQaVZmTXpzaTFrX0lsS2x6bDMzcE5TLVYzUGRXdG5JczIzeXlLV2FjZXhtb19IelBfYnZ2blgyV202dk1vMkJNcmxURm1KdjNfdTNMd3hhYk1BZ0lGZXhnaUplZ1RXQVJxY1d2aUZjcDY?oc=5",
-          "published": "Thu, 17 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "The Indian Air Force aims for 350 to 500 stealth Ghatak drones for its Rafale, Tejas and Su-30MKI - Meta-Defense",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLUIwZEZkUG4teVJ4Q1RDb1BuTTlGRDlhZ2hvS2JjOWNKQ3cydzBuMndRY2RibXJreXFTTmE0VngyVUJ2anRpMGZrN2hPM2ZBRkFzVzRUTWRHMS0wWF9JYjFyZ21Ud2JlQjFDX1VoSGFubTh5bUtqRzc2WW1hcUxDOVd2d1RQSXFVdTVkNW1UN2c4cnUtQ3BNVy1sWmp4dw?oc=5",
-          "published": "Tue, 21 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "title": "French nuclear weapons, 2025 - Bulletin of the Atomic Scientists",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zVl9uVUl0YVVlelVCZGUxdnFUWGZyMWRxeVRTclFWcUxnVHNNWTVYNUdPdGdEVXJ3U2hFNl90SXdqUkllRU1ObWJ4OWhvQXNzeGJxNGQ0ZGdaWUJzdkU1cTZGRm5Wa29OeE1CX3JzUE5RUUxjN0Zn?oc=5",
-          "published": "Tue, 15 Jul 2025 07:00:00 GMT"
-        },
-        {
-          "title": "Burkina Faso Air Force - MiGFlug",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0M3Nucmx1NHozX2I5VFZIel9ZZFhhakUyVnZVczM5VFBmS21TeUpDZHdlRTNRQUY4eUMtbzM0WUEtNl9zUHpxUnR2OER2cml0VjZWbng3dVNidGE5b3Zuem5lTlI?oc=5",
-          "published": "Sat, 03 Oct 2026 08:52:10 GMT"
-        }
-      ],
-      "videos": [],
-      "evidence": [
-        {
-          "source": "Google Trends",
-          "type": "trending_search",
-          "url": "https://trends.google.com/trending/rss?geo=FR"
-        },
-        {
-          "source": "Google News",
-          "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWQwblA0MVBmcU1Nb0lUMERFR2gtSlVaenJsNGVzVnkwSkZnWDJxMzI5QXlORXdtR2hCUncwTGZQaVZmTXpzaTFrX0lsS2x6bDMzcE5TLVYzUGRXdG5JczIzeXlLV2FjZXhtb19IelBfYnZ2blgyV202dk1vMkJNcmxURm1KdjNfdTNMd3hhYk1BZ0lGZXhnaUplZ1RXQVJxY1d2aUZjcDY?oc=5"
-        },
-        {
-          "source": "Google News",
-          "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLUIwZEZkUG4teVJ4Q1RDb1BuTTlGRDlhZ2hvS2JjOWNKQ3cydzBuMndRY2RibXJreXFTTmE0VngyVUJ2anRpMGZrN2hPM2ZBRkFzVzRUTWRHMS0wWF9JYjFyZ21Ud2JlQjFDX1VoSGFubTh5bUtqRzc2WW1hcUxDOVd2d1RQSXFVdTVkNW1UN2c4cnUtQ3BNVy1sWmp4dw?oc=5"
-        },
-        {
-          "source": "Google News",
-          "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zVl9uVUl0YVVlelVCZGUxdnFUWGZyMWRxeVRTclFWcUxnVHNNWTVYNUdPdGdEVXJ3U2hFNl90SXdqUkllRU1ObWJ4OWhvQXNzeGJxNGQ0ZGdaWUJzdkU1cTZGRm5Wa29OeE1CX3JzUE5RUUxjN0Zn?oc=5"
-        },
-        {
-          "source": "Google News",
-          "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0M3Nucmx1NHozX2I5VFZIel9ZZFhhakUyVnZVczM5VFBmS21TeUpDZHdlRTNRQUY4eUMtbzM0WUEtNl9zUHpxUnR2OER2cml0VjZWbng3dVNidGE5b3Zuem5lTlI?oc=5"
-        }
-      ],
-      "productStatus": "candidate_unverified"
-    }
-  ],
+  "updatedAt": "2026-11-28T23:46:54.277877+00:00",
+  "items": [],
   "sourceStatus": {
     "Google Trends": "reachable",
     "Google News": "supporting_evidence_only",
@@ -73,5 +10,5 @@
     "Facebook": "not_connected",
     "Reddit": "not_connected"
   },
-  "note": "Google Trends candidate searches only. Editorial headlines are never product listings; verified merchant offers required."
+  "note": "No product candidates found in accessible feeds; check GitHub Actions logs and source availability."
 }

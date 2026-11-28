@@ -1,41 +1,36 @@
 {
-  "updatedAt": "2026-11-28T08:05:58.783119+00:00",
+  "updatedAt": "2026-11-28T16:59:07.071743+00:00",
   "items": [
     {
-      "name": "ps5 console",
-      "region": "Canada",
-      "geo": "CA",
-      "traffic": "100+",
-      "published": "Fri, 27 Nov 2026 23:30:00 -0800",
+      "name": "drone de combat",
+      "region": "Franța",
+      "geo": "FR",
+      "traffic": "200+",
+      "published": "Sat, 28 Nov 2026 08:30:00 -0800",
       "source": "Google Trends RSS",
-      "url": "https://trends.google.com/trending/rss?geo=CA",
-      "trendThumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFy8HCNr5nf9X333WJBZ1oKaptht3euJSrsZcPvOwg7rEmWQIJ3-2xMkrMSKE",
+      "url": "https://trends.google.com/trending/rss?geo=FR",
+      "trendThumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDX1NK4d3A5YQH9_369iGbcGCq5jdOs9fYociukqQh5xM9ZNizcs2N8B4RRR8",
       "trafficType": "approximate_trending_searches",
       "news": [
         {
-          "title": "Black Friday PlayStation deals are selling out fast: See the best of what's left - Mashable",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmM1cnd5VGRIRy1wS09WM05mWmhlMWNBaWktdVh6d0tlaVQ3Q3c3QXljd3ZUWUJIdFd1V3UxV2tYTm40ZmtKQVN4eUl0LUtzXzRrU0VFRlgtVUNJa3FoMENrVE9ZclExQ0JIZEhtbmdOZFB2REZGS3VhdTZ2clRmQQ?oc=5",
-          "published": "Fri, 27 Nov 2026 19:32:48 GMT"
+          "title": "NATO’s Drone Wingmen: USAFE Prepares for Allied CCAs - MiGFlug",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWQwblA0MVBmcU1Nb0lUMERFR2gtSlVaenJsNGVzVnkwSkZnWDJxMzI5QXlORXdtR2hCUncwTGZQaVZmTXpzaTFrX0lsS2x6bDMzcE5TLVYzUGRXdG5JczIzeXlLV2FjZXhtb19IelBfYnZ2blgyV202dk1vMkJNcmxURm1KdjNfdTNMd3hhYk1BZ0lGZXhnaUplZ1RXQVJxY1d2aUZjcDY?oc=5",
+          "published": "Thu, 17 Sep 2026 07:00:00 GMT"
         },
         {
-          "title": "PS5s Are in Short Supply for Black Friday, but You Can Still Buy One - Lifehacker",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZeUJzdnZGek5aY0R1YWg0QW9vaUhmSDlyY0FBZ20zRWVlTGx3VDNUMHA1UVVQNDFJLVhaYlE1cUw1ZGN3V2ZHT2tnbEJYTEI5NXRwQjd3MHYwU3llX1k4bFoycUdocnZNTDJKU3RHRzNuNzJxanZxdw?oc=5",
-          "published": "Wed, 25 Nov 2026 21:00:00 GMT"
+          "title": "The Indian Air Force aims for 350 to 500 stealth Ghatak drones for its Rafale, Tejas and Su-30MKI - Meta-Defense",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLUIwZEZkUG4teVJ4Q1RDb1BuTTlGRDlhZ2hvS2JjOWNKQ3cydzBuMndRY2RibXJreXFTTmE0VngyVUJ2anRpMGZrN2hPM2ZBRkFzVzRUTWRHMS0wWF9JYjFyZ21Ud2JlQjFDX1VoSGFubTh5bUtqRzc2WW1hcUxDOVd2d1RQSXFVdTVkNW1UN2c4cnUtQ3BNVy1sWmp4dw?oc=5",
+          "published": "Tue, 21 Jul 2026 07:00:00 GMT"
         },
         {
-          "title": "PlayStation is Heading Into the Black Friday Sale Season Without a Single Discount on Its PS5 Consoles — But Why? - IGN",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNRG95dUx1aFhSSTY4S29SQ2lSano2NHNQUmpFV0hHczFqeXdsVmJRUjJZZzVsaFlyMWxUazgzWUw2bC1POFdUN2VhMkx0eWMzUXFkMF9PVDhidGFzRno4YXRmelotT05uMHZ3Q3NhMmlGQQ?oc=5",
-          "published": "Fri, 27 Nov 2026 14:39:59 GMT"
+          "title": "French nuclear weapons, 2025 - Bulletin of the Atomic Scientists",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zVl9uVUl0YVVlelVCZGUxdnFUWGZyMWRxeVRTclFWcUxnVHNNWTVYNUdPdGdEVXJ3U2hFNl90SXdqUkllRU1ObWJ4OWhvQXNzeGJxNGQ0ZGdaWUJzdkU1cTZGRm5Wa29OeE1CX3JzUE5RUUxjN0Zn?oc=5",
+          "published": "Tue, 15 Jul 2025 07:00:00 GMT"
         },
         {
-          "title": "Best Buy has the only GTA 6 PS5 console bundle deal on Black Friday. Get it before it sells out - New York Post",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVE1fRWx4SzlQSXdIcm1nci1SMW5zaEU2OE42WWFrT1pUZVhwaURjVXVGc1hjVGxTVF90cXV5M1hMcnp6YmtkcDdOdWdGel9hRkdCZHZoNkthYzZORExPZG5KNG82dFgtWG91cC1JZVJNQS1mMHVUUXF4XzJ2Nk9XczRGR3JaX1czYU1XRg?oc=5",
-          "published": "Fri, 27 Nov 2026 15:37:06 GMT"
-        },
-        {
-          "title": "Can I get a PS5 before Christmas in the UK? What about the PS5 Pro? - T3",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRXNKREg5a0JHRjdwT09kQUJjblFiek1ZNndoV3k0YjJCN3NJSmVnTlRwZ1pXTkk2bUdXLVJsQWxLU0llYzFTaWRZeVJMbGkyckxpTGNIbGxFUE1qZ29qQTAwbDdpRkNlU0pBOGdYeHhneVNNekVlUk5DbXJvajhNNEtxaEptTzRJMVhHeWJhOGJhSXdyeldSdE53VFU?oc=5",
-          "published": "Fri, 27 Nov 2026 10:35:41 GMT"
+          "title": "Burkina Faso Air Force - MiGFlug",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0M3Nucmx1NHozX2I5VFZIel9ZZFhhakUyVnZVczM5VFBmS21TeUpDZHdlRTNRQUY4eUMtbzM0WUEtNl9zUHpxUnR2OER2cml0VjZWbng3dVNidGE5b3Zuem5lTlI?oc=5",
+          "published": "Sat, 03 Oct 2026 08:52:10 GMT"
         }
       ],
       "videos": [],
@@ -43,32 +38,27 @@
         {
           "source": "Google Trends",
           "type": "trending_search",
-          "url": "https://trends.google.com/trending/rss?geo=CA"
+          "url": "https://trends.google.com/trending/rss?geo=FR"
         },
         {
           "source": "Google News",
           "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmM1cnd5VGRIRy1wS09WM05mWmhlMWNBaWktdVh6d0tlaVQ3Q3c3QXljd3ZUWUJIdFd1V3UxV2tYTm40ZmtKQVN4eUl0LUtzXzRrU0VFRlgtVUNJa3FoMENrVE9ZclExQ0JIZEhtbmdOZFB2REZGS3VhdTZ2clRmQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWQwblA0MVBmcU1Nb0lUMERFR2gtSlVaenJsNGVzVnkwSkZnWDJxMzI5QXlORXdtR2hCUncwTGZQaVZmTXpzaTFrX0lsS2x6bDMzcE5TLVYzUGRXdG5JczIzeXlLV2FjZXhtb19IelBfYnZ2blgyV202dk1vMkJNcmxURm1KdjNfdTNMd3hhYk1BZ0lGZXhnaUplZ1RXQVJxY1d2aUZjcDY?oc=5"
         },
         {
           "source": "Google News",
           "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZeUJzdnZGek5aY0R1YWg0QW9vaUhmSDlyY0FBZ20zRWVlTGx3VDNUMHA1UVVQNDFJLVhaYlE1cUw1ZGN3V2ZHT2tnbEJYTEI5NXRwQjd3MHYwU3llX1k4bFoycUdocnZNTDJKU3RHRzNuNzJxanZxdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLUIwZEZkUG4teVJ4Q1RDb1BuTTlGRDlhZ2hvS2JjOWNKQ3cydzBuMndRY2RibXJreXFTTmE0VngyVUJ2anRpMGZrN2hPM2ZBRkFzVzRUTWRHMS0wWF9JYjFyZ21Ud2JlQjFDX1VoSGFubTh5bUtqRzc2WW1hcUxDOVd2d1RQSXFVdTVkNW1UN2c4cnUtQ3BNVy1sWmp4dw?oc=5"
         },
         {
           "source": "Google News",
           "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNRG95dUx1aFhSSTY4S29SQ2lSano2NHNQUmpFV0hHczFqeXdsVmJRUjJZZzVsaFlyMWxUazgzWUw2bC1POFdUN2VhMkx0eWMzUXFkMF9PVDhidGFzRno4YXRmelotT05uMHZ3Q3NhMmlGQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zVl9uVUl0YVVlelVCZGUxdnFUWGZyMWRxeVRTclFWcUxnVHNNWTVYNUdPdGdEVXJ3U2hFNl90SXdqUkllRU1ObWJ4OWhvQXNzeGJxNGQ0ZGdaWUJzdkU1cTZGRm5Wa29OeE1CX3JzUE5RUUxjN0Zn?oc=5"
         },
         {
           "source": "Google News",
           "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVE1fRWx4SzlQSXdIcm1nci1SMW5zaEU2OE42WWFrT1pUZVhwaURjVXVGc1hjVGxTVF90cXV5M1hMcnp6YmtkcDdOdWdGel9hRkdCZHZoNkthYzZORExPZG5KNG82dFgtWG91cC1JZVJNQS1mMHVUUXF4XzJ2Nk9XczRGR3JaX1czYU1XRg?oc=5"
-        },
-        {
-          "source": "Google News",
-          "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRXNKREg5a0JHRjdwT09kQUJjblFiek1ZNndoV3k0YjJCN3NJSmVnTlRwZ1pXTkk2bUdXLVJsQWxLU0llYzFTaWRZeVJMbGkyckxpTGNIbGxFUE1qZ29qQTAwbDdpRkNlU0pBOGdYeHhneVNNekVlUk5DbXJvajhNNEtxaEptTzRJMVhHeWJhOGJhSXdyeldSdE53VFU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0M3Nucmx1NHozX2I5VFZIel9ZZFhhakUyVnZVczM5VFBmS21TeUpDZHdlRTNRQUY4eUMtbzM0WUEtNl9zUHpxUnR2OER2cml0VjZWbng3dVNidGE5b3Zuem5lTlI?oc=5"
         }
       ],
       "productStatus": "candidate_unverified"

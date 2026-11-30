@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-11-30T00:29:59.249775+00:00",
-  "items": [],
+  "updatedAt": "2026-11-30T11:54:36.016402+00:00",
+  "items": [
+    {
+      "name": "russia finland border drone activity",
+      "region": "Finlanda",
+      "geo": "FI",
+      "traffic": "500+",
+      "published": "Mon, 30 Nov 2026 01:40:00 -0800",
+      "source": "Google Trends RSS",
+      "url": "https://trends.google.com/trending/rss?geo=FI",
+      "trendThumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEMoa6UDPeFZM7I4bmh83tD_HxYC223IroeEw0Ef2_lmJOp_AmlL2EKpabRuc",
+      "trafficType": "approximate_trending_searches",
+      "news": [],
+      "videos": [],
+      "evidence": [
+        {
+          "source": "Google Trends",
+          "type": "trending_search",
+          "url": "https://trends.google.com/trending/rss?geo=FI"
+        }
+      ],
+      "productStatus": "candidate_unverified"
+    }
+  ],
   "sourceStatus": {
     "Google Trends": "reachable",
     "Google News": "supporting_evidence_only",
@@ -10,5 +32,5 @@
     "Facebook": "not_connected",
     "Reddit": "not_connected"
   },
-  "note": "No product candidates found in accessible feeds; check GitHub Actions logs and source availability."
+  "note": "Google Trends candidate searches only. Editorial headlines are never product listings; verified merchant offers required."
 }

@@ -1,6 +1,49 @@
 {
-  "updatedAt": "2026-12-05T03:41:23.744954+00:00",
-  "items": [],
+  "updatedAt": "2026-12-05T13:30:22.839801+00:00",
+  "items": [
+    {
+      "name": "robot umanoide",
+      "region": "Italia",
+      "geo": "IT",
+      "traffic": "200+",
+      "published": "Sat, 5 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS",
+      "url": "https://trends.google.com/trending/rss?geo=IT",
+      "trendThumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzUIS94RFzVGqj67Inoux2FeJipiOgzoGVHQhlVjYuc5F9PQ605kpW-J1l-fQ",
+      "trafficType": "approximate_trending_searches",
+      "news": [
+        {
+          "title": "Samsung Electronics si prepara al debutto del suo primo robot umanoide - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUdsRVRLTVBONy04aVJqVTBNc29mRW1xeWZPLVZhdDJTajlvTldMa3AwUXJKdU0yUW1MT3FPeTNtNjdLVTVOc2FyVDdDcy12ZDBWQ2J5eHZ4U09kNkZnSGJVeS1idFcxdDBheXh2N2gwZ2l1eWYybXBBREMwcmZPV1JsRlE5VTQ2OVBXbjFzbVRjZw?oc=5",
+          "published": "Sun, 29 Nov 2026 03:30:14 GMT"
+        },
+        {
+          "title": "UBTECH Launches UWORLD U1, the World's First Full-Size Mass-Produced Ultra-Bionic Humanoid Robot - PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOalI5NHlGWTBJVW1HTlNQdjhzZ3JxZXpwUjZpOFRTQzFhLTNZSWxMMjh0dWhuTTB4M2JrQ3RlT2VoTWN2Zlo0dks4MW8zYTFJUGFLTkh6anFEX1ZTaDh6TTM2cUNYYTllYnV6RzRUYVdnS3dEcV9MdXpRbHpkQmZkdVZWZkhVRnlfVUh2SkFYRW5Rd3Vnd2FTSm5oTTVRNGlsSUpFQUJSZzJFazhfZGlDeEVCZFZqTkhlUTYzRDVFS09kQmNtV01nNzFseWhicEhYNGpaX3J5Ym5CTVNGWDFfcFdBaGw?oc=5",
+          "published": "Tue, 30 Jun 2026 07:00:00 GMT"
+        }
+      ],
+      "videos": [],
+      "evidence": [
+        {
+          "source": "Google Trends",
+          "type": "trending_search",
+          "url": "https://trends.google.com/trending/rss?geo=IT"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUdsRVRLTVBONy04aVJqVTBNc29mRW1xeWZPLVZhdDJTajlvTldMa3AwUXJKdU0yUW1MT3FPeTNtNjdLVTVOc2FyVDdDcy12ZDBWQ2J5eHZ4U09kNkZnSGJVeS1idFcxdDBheXh2N2gwZ2l1eWYybXBBREMwcmZPV1JsRlE5VTQ2OVBXbjFzbVRjZw?oc=5"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOalI5NHlGWTBJVW1HTlNQdjhzZ3JxZXpwUjZpOFRTQzFhLTNZSWxMMjh0dWhuTTB4M2JrQ3RlT2VoTWN2Zlo0dks4MW8zYTFJUGFLTkh6anFEX1ZTaDh6TTM2cUNYYTllYnV6RzRUYVdnS3dEcV9MdXpRbHpkQmZkdVZWZkhVRnlfVUh2SkFYRW5Rd3Vnd2FTSm5oTTVRNGlsSUpFQUJSZzJFazhfZGlDeEVCZFZqTkhlUTYzRDVFS09kQmNtV01nNzFseWhicEhYNGpaX3J5Ym5CTVNGWDFfcFdBaGw?oc=5"
+        }
+      ],
+      "productStatus": "candidate_unverified"
+    }
+  ],
   "sourceStatus": {
     "Google Trends": "reachable",
     "Google News": "supporting_evidence_only",
@@ -10,5 +53,5 @@
     "Facebook": "not_connected",
     "Reddit": "not_connected"
   },
-  "note": "No product candidates found in accessible feeds; check GitHub Actions logs and source availability."
+  "note": "Google Trends candidate searches only. Editorial headlines are never product listings; verified merchant offers required."
 }

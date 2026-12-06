@@ -1,6 +1,79 @@
 {
-  "updatedAt": "2026-12-06T03:20:13.938300+00:00",
-  "items": [],
+  "updatedAt": "2026-12-06T13:43:34.393372+00:00",
+  "items": [
+    {
+      "name": "skylrk headphones",
+      "region": "Canada",
+      "geo": "CA",
+      "traffic": "200+",
+      "published": "Sun, 6 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS",
+      "url": "https://trends.google.com/trending/rss?geo=CA",
+      "trendThumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqlNvH3KLrAaMIrkGavHPrDmnj4ZWAJjBzWBObG8rPpgVakuLhSwGZbhJ5qxk",
+      "trafficType": "approximate_trending_searches",
+      "news": [
+        {
+          "title": "Justin Bieber officially launches SKYLRK Audio to be available in Target stores nationwide - Mashable",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUpKSU9rYWFIYW1raHM0aHF4TDVCNXpLdXNXWDlGdHVlVFZHT2VUd3FZSlY4c1AtUWxhNi0zdFd5N2QxWVdWYWtPQmZFdlRVQzgzZUFXb1BTNXdlTkdYRDUzTkhhY2pEUVhHQnhBal9FSlBvTE55MmlwS01VQW9US0NkNA?oc=5",
+          "published": "Wed, 02 Dec 2026 17:11:21 GMT"
+        },
+        {
+          "title": "Justin Bieber's Skylrk Is Selling Wired Earbuds and a Speaker - Gizmodo",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zdDVsOUpkdE9sUGRWRWlPWk9uRG5LYTZxSDZQc2tEaVBSdTlrU05jaFloSGpnNjRLUDlDVlIyb05CVkMyaG9QMjVHOVdiLUZIeXQtTUYycHFnUWhaU0xvWXVHVU1Felc2c3F0ZVhqQnFvRC1yUXdZX3BKQ1g?oc=5",
+          "published": "Thu, 03 Dec 2026 16:00:41 GMT"
+        },
+        {
+          "title": "Skylrk Headphones: Pink First Drop Moves Into Production - شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pWFMtejEteDRSbklpT2doMUNmM0dzbjhpTF9sSklLR2VnZ095TFNuWG9Jd1hCeGhFZy1ubFRlUHdVdDNRVFZ4aVV3TC1zTElTYjVR?oc=5",
+          "published": "Thu, 03 Dec 2026 07:06:47 GMT"
+        },
+        {
+          "title": "These retro wired earphones actually light up! Hailey Bieber shows off SKYLRK’s new wired earbuds - Popbee",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0MDE4RUNoTHA3YUJyeFJab0o4QUJzYURNN1pBMWtXS1kxQ2hoYjc3UHY0THBDeUFtREZnTklQRkxBNTJVUWhhcFdXdjN2cHZFMmFmTVREa2JkOXByY3FwNlgtNkdyR0FtZzBFN2NR?oc=5",
+          "published": "Wed, 07 Oct 2026 06:19:20 GMT"
+        },
+        {
+          "title": "SKYLRK Headphones: Justin Bieber Teases New Audio Devices - PAP Magazine",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYXZmOG9MTGtrVFNIZUNJeVlFX2ROamxieXhiZVdKeDFDU3VKczNOMmNiMjFSQWRxVzF5Z0hnbVZnVDNMT1FoeG44WWZvck5EV0VBeE16b0tCNGtaYUt5dXF1N29yTHNob2o2R3NZY3RXc3FzZ3ZuUDZzc2p6cEFoV29OZ1hUcEY4Z3hSMA?oc=5",
+          "published": "Wed, 02 Sep 2026 07:00:00 GMT"
+        }
+      ],
+      "videos": [],
+      "evidence": [
+        {
+          "source": "Google Trends",
+          "type": "trending_search",
+          "url": "https://trends.google.com/trending/rss?geo=CA"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUpKSU9rYWFIYW1raHM0aHF4TDVCNXpLdXNXWDlGdHVlVFZHT2VUd3FZSlY4c1AtUWxhNi0zdFd5N2QxWVdWYWtPQmZFdlRVQzgzZUFXb1BTNXdlTkdYRDUzTkhhY2pEUVhHQnhBal9FSlBvTE55MmlwS01VQW9US0NkNA?oc=5"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zdDVsOUpkdE9sUGRWRWlPWk9uRG5LYTZxSDZQc2tEaVBSdTlrU05jaFloSGpnNjRLUDlDVlIyb05CVkMyaG9QMjVHOVdiLUZIeXQtTUYycHFnUWhaU0xvWXVHVU1Felc2c3F0ZVhqQnFvRC1yUXdZX3BKQ1g?oc=5"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pWFMtejEteDRSbklpT2doMUNmM0dzbjhpTF9sSklLR2VnZ095TFNuWG9Jd1hCeGhFZy1ubFRlUHdVdDNRVFZ4aVV3TC1zTElTYjVR?oc=5"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0MDE4RUNoTHA3YUJyeFJab0o4QUJzYURNN1pBMWtXS1kxQ2hoYjc3UHY0THBDeUFtREZnTklQRkxBNTJVUWhhcFdXdjN2cHZFMmFmTVREa2JkOXByY3FwNlgtNkdyR0FtZzBFN2NR?oc=5"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYXZmOG9MTGtrVFNIZUNJeVlFX2ROamxieXhiZVdKeDFDU3VKczNOMmNiMjFSQWRxVzF5Z0hnbVZnVDNMT1FoeG44WWZvck5EV0VBeE16b0tCNGtaYUt5dXF1N29yTHNob2o2R3NZY3RXc3FzZ3ZuUDZzc2p6cEFoV29OZ1hUcEY4Z3hSMA?oc=5"
+        }
+      ],
+      "productStatus": "candidate_unverified"
+    }
+  ],
   "sourceStatus": {
     "Google Trends": "reachable",
     "Google News": "supporting_evidence_only",
@@ -10,5 +83,5 @@
     "Facebook": "not_connected",
     "Reddit": "not_connected"
   },
-  "note": "No product candidates found in accessible feeds; check GitHub Actions logs and source availability."
+  "note": "Google Trends candidate searches only. Editorial headlines are never product listings; verified merchant offers required."
 }

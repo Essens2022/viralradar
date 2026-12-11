@@ -1,79 +1,6 @@
 {
-  "updatedAt": "2026-12-11T05:59:10.947558+00:00",
-  "items": [
-    {
-      "name": "nutribullet blender recall",
-      "region": "Canada",
-      "geo": "CA",
-      "traffic": "1000+",
-      "published": "Thu, 10 Dec 2026 20:40:00 -0800",
-      "source": "Google Trends RSS",
-      "url": "https://trends.google.com/trending/rss?geo=CA",
-      "trendThumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6vEasbAs9eB01YtzoMQvWdSpEKI85oxE3ulqwf3KXufDxjaptevp-XpkGKKo",
-      "trafficType": "approximate_trending_searches",
-      "news": [
-        {
-          "title": "Capital Brands Recalls About 31.5 Million Nutribullet 600 and 900 Series Blenders Due to Laceration and Burn Hazards - CPSC.gov",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY3lDWFE5VTByVHZDUjkwWVlvLVdyTFNFYk0wMUhqcDlCRlJyd2d0dG1hY3lMbU54aVpCTUZlZ1JKNXh3U3d2akE5NEY0S3ZXRURKS2IyRUhmRlhMX202eEtMUmtBdWhBd1AtRmw3SXltWW9OU2ZWd1lMa2MtbDZVMmFXWEFLR0xTUlhZTVBzY3E5RmxSSXluVGFiTUxxc29fNjFpaUlMal9pTTlHVmxSc1FuV2g0RFphSVhjRHBNYTlSWmpzcWdVSFR4MGlzY0N5SlAtRFF2LVRzVm1ZaldKczBNQ1g?oc=5",
-          "published": "Thu, 10 Dec 2026 14:06:11 GMT"
-        },
-        {
-          "title": "31.5 million Nutribullet blenders recalled over reports of burns, lacerations - NBC New York",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkRoSG9WYjF5aHFpNFQ1LXFnbXBmdFVDd2xoaWF1QXFwYy1iMUJkSWZHejRQcENpcXMxYzY1QmdQV1JvOW5jTVJKN2FBOU43S0xDSmkzRU9aajc5dGVnNkJGTHY0dG03VlRyaEhDdlNhSjRPUXB3RjR6R1NuNTBXQ0tmUkZDbkUwSTRsVTdTYUZCMnZiOWR0M280bGNNT1FQYmlZVXk0RDVrc1VD0gG0AUFVX3lxTE9pRnRwSmowcUJQT040R1l5Wmg1QzJMOG44UkZrQnZnNU1HVkh6aDZnMGZqQi1HLWZja0UxOFNtQTV1TVptX1U4enRKNmpYeV94SGxHMGQtTW1XSlJqQkNvX3E4dS1kQ1B2dGdTMUFwQVd1dmtfcVNpOGg5Tno0djZiX3pydEFyR0lCcWIxLVFCaHpWM1VnbkN3RkRISW4zeHdfaVl5Mnc5dDZNZTNVZ0ZidzZxQg?oc=5",
-          "published": "Thu, 10 Dec 2026 15:55:58 GMT"
-        },
-        {
-          "title": "More than 31.5M Nutribullet blenders recalled. See affected models - USA Today",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS2Q1bXp5TkNjeW5PMjFrU2ZCZktBUnVjazczSmh4aE1mOFRHSzRaZmY2WFBUSE5abjJPNVE2ZEpnXzVzYzljY2lxVFRQVzNpb3gzdzk0MXhyLUtnTkhrejNCS1FkSUVMeEcyQnVZMGZoMDYzdHktcnEwZ04yRExqeVlhcWhxX3Z0NldnV2RkV2t1UGd4YlM3RVFBc1pyM2tkamFSQUVmQldrUVAxVllXN2FSa3FnMU82VlhacHpMSFNYUS0tV1BzNUtqRmphM3JPMEE?oc=5",
-          "published": "Thu, 10 Dec 2026 20:11:00 GMT"
-        },
-        {
-          "title": "More Than 31 Million Nutribullet Blenders Recalled After Reports of Lacerations, Burns - TODAY.com",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZV8yeGlURWYtaEtfdnd1VTBpN21rSG1FcWZ6RmgxeFVTMEZDdkFhUnh0RXhlbHl4T0w4V09pYnl4LVQtczg3Z09za0phdGFOYTZYaXRmUlVLRUlXSEVSUnlEMGFNR2NER3hKZk5rYVRxYlBmM3F2TlU2Vm9SemR4Q2dhZkY?oc=5",
-          "published": "Thu, 10 Dec 2026 21:33:06 GMT"
-        },
-        {
-          "title": "31.5 million Nutribullet blenders recalled after hundreds of cut and burn injuries - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YMEJ4T1pWR09MWW9KeGZ3M21TQWpoem1HNUV1QXc0MnZrcWtCY0VKYzBHY2RFbWJjcVYyM3p3VkstSUZWeDc0R0NiRXVta2dBcDNoY0Y3d1VheDItVTJIOHR1dmhwLTIxbDJudUQ5dkU4OHhtajRna1h3UQ?oc=5",
-          "published": "Thu, 10 Dec 2026 18:11:00 GMT"
-        }
-      ],
-      "videos": [],
-      "evidence": [
-        {
-          "source": "Google Trends",
-          "type": "trending_search",
-          "url": "https://trends.google.com/trending/rss?geo=CA"
-        },
-        {
-          "source": "Google News",
-          "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY3lDWFE5VTByVHZDUjkwWVlvLVdyTFNFYk0wMUhqcDlCRlJyd2d0dG1hY3lMbU54aVpCTUZlZ1JKNXh3U3d2akE5NEY0S3ZXRURKS2IyRUhmRlhMX202eEtMUmtBdWhBd1AtRmw3SXltWW9OU2ZWd1lMa2MtbDZVMmFXWEFLR0xTUlhZTVBzY3E5RmxSSXluVGFiTUxxc29fNjFpaUlMal9pTTlHVmxSc1FuV2g0RFphSVhjRHBNYTlSWmpzcWdVSFR4MGlzY0N5SlAtRFF2LVRzVm1ZaldKczBNQ1g?oc=5"
-        },
-        {
-          "source": "Google News",
-          "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkRoSG9WYjF5aHFpNFQ1LXFnbXBmdFVDd2xoaWF1QXFwYy1iMUJkSWZHejRQcENpcXMxYzY1QmdQV1JvOW5jTVJKN2FBOU43S0xDSmkzRU9aajc5dGVnNkJGTHY0dG03VlRyaEhDdlNhSjRPUXB3RjR6R1NuNTBXQ0tmUkZDbkUwSTRsVTdTYUZCMnZiOWR0M280bGNNT1FQYmlZVXk0RDVrc1VD0gG0AUFVX3lxTE9pRnRwSmowcUJQT040R1l5Wmg1QzJMOG44UkZrQnZnNU1HVkh6aDZnMGZqQi1HLWZja0UxOFNtQTV1TVptX1U4enRKNmpYeV94SGxHMGQtTW1XSlJqQkNvX3E4dS1kQ1B2dGdTMUFwQVd1dmtfcVNpOGg5Tno0djZiX3pydEFyR0lCcWIxLVFCaHpWM1VnbkN3RkRISW4zeHdfaVl5Mnc5dDZNZTNVZ0ZidzZxQg?oc=5"
-        },
-        {
-          "source": "Google News",
-          "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS2Q1bXp5TkNjeW5PMjFrU2ZCZktBUnVjazczSmh4aE1mOFRHSzRaZmY2WFBUSE5abjJPNVE2ZEpnXzVzYzljY2lxVFRQVzNpb3gzdzk0MXhyLUtnTkhrejNCS1FkSUVMeEcyQnVZMGZoMDYzdHktcnEwZ04yRExqeVlhcWhxX3Z0NldnV2RkV2t1UGd4YlM3RVFBc1pyM2tkamFSQUVmQldrUVAxVllXN2FSa3FnMU82VlhacHpMSFNYUS0tV1BzNUtqRmphM3JPMEE?oc=5"
-        },
-        {
-          "source": "Google News",
-          "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZV8yeGlURWYtaEtfdnd1VTBpN21rSG1FcWZ6RmgxeFVTMEZDdkFhUnh0RXhlbHl4T0w4V09pYnl4LVQtczg3Z09za0phdGFOYTZYaXRmUlVLRUlXSEVSUnlEMGFNR2NER3hKZk5rYVRxYlBmM3F2TlU2Vm9SemR4Q2dhZkY?oc=5"
-        },
-        {
-          "source": "Google News",
-          "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YMEJ4T1pWR09MWW9KeGZ3M21TQWpoem1HNUV1QXc0MnZrcWtCY0VKYzBHY2RFbWJjcVYyM3p3VkstSUZWeDc0R0NiRXVta2dBcDNoY0Y3d1VheDItVTJIOHR1dmhwLTIxbDJudUQ5dkU4OHhtajRna1h3UQ?oc=5"
-        }
-      ],
-      "productStatus": "candidate_unverified"
-    }
-  ],
+  "updatedAt": "2026-12-11T23:45:20.629647+00:00",
+  "items": [],
   "sourceStatus": {
     "Google Trends": "reachable",
     "Google News": "supporting_evidence_only",
@@ -83,5 +10,5 @@
     "Facebook": "not_connected",
     "Reddit": "not_connected"
   },
-  "note": "Google Trends candidate searches only. Editorial headlines are never product listings; verified merchant offers required."
+  "note": "No product candidates found in accessible feeds; check GitHub Actions logs and source availability."
 }

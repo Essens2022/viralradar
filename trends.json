@@ -1,6 +1,79 @@
 {
-  "updatedAt": "2026-12-23T11:39:42.010878+00:00",
-  "items": [],
+  "updatedAt": "2026-12-23T19:09:40.701895+00:00",
+  "items": [
+    {
+      "name": "finland drone",
+      "region": "Regatul Unit",
+      "geo": "GB",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS",
+      "url": "https://trends.google.com/trending/rss?geo=GB",
+      "trendThumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw8aUNRS4tvsKiIJqIdxAkeOMGdKbvbYV413sE1IVSBNGv1SPVs4a2P8JCSfI",
+      "trafficType": "approximate_trending_searches",
+      "news": [
+        {
+          "title": "Ukraine's Sine Engineering launches joint defense tech initiative with Finland - The Kyiv Independent",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRjVqRXlpZm1fRFB3UG1oaU4xaVJfUGluWURKanlmcEY0enRlYlYwSmI1RS1EVmI1WUlDbmdoekZrcE8tVHBJNHlrRkRvdV9tM19sdGRzMnFpUjNCLWN4ZmlRMEhXR2RPblF6bkZ2Y2VHTG9yRUdoaXd2X0ZDR2oxRVgxeHU5ZWFUdEZSek41MDdObE5KektNdjRGLUdMZ1BhSHRWcURVVXJFZw?oc=5",
+          "published": "Sat, 24 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Ukraine Signs Drone Deal with Finland to Boost Security Partnerships - Global Banking & Finance Review",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS28zTjVHcjZ4SWQybDY3X3FhVzE1TVQ3Z0swUkRxTC1MbUhKS2owc1RXUG42RkRMdXVqSDNLRy1TSTJjdzN1ZTZOaVBNOFhLV2JheXFpWTgtSjVaemQyd0tVQnNLMXpyTTBLazRFRXJjSHpVVThmUXc2ZVBGc1pySERCVGpwZWZYNmxWUVNYTmtwUWsxTzNwNFhEdGFQc28?oc=5",
+          "published": "Wed, 23 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Finland shoots down drone in its airspace - upi",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcGtiN29JbjJSeFZfbkdDZEVxU0RCbFhOQmZoNnpiQnZ5WWdKaG9mcWR6ME0yalptWXBOQ2FlYkJzQzljMjg2Z2ROdnpKZkYyT1RHRDhaUWVXVFV1LUVFNTFvdzFPb1JLN24tajVQbTFQX3BjU2k4LXpyYXBvT3hib2N5UU5IRjN4UDQwcE95WEF5VVHSAZgBQVVfeXFMUDhTNDFZNnM0TTRKUm5LanNLWS1SbVNIX21ldjZTMXJiMlU5WVRyZl9QQ190WDRRUU42NWNoNTBGSEpVZk1iNGlRSlNrcnY2M2dUSVRlR3YzMm1XRlkwOEpnektKdFQ0OW9MUnF3YlJPMXRwcVdOOFlIS3JXeFhFU2ZydlpOak5qMzZvcWtWTDdVVGRpX0t2UGk?oc=5",
+          "published": "Wed, 23 Dec 2026 17:01:55 GMT"
+        },
+        {
+          "title": "Finnish fighter jets shoot down suspected drone or missile in country’s airspace - AP News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanhoRTlqOEZKUUx4ZWpYZ2VaOEFCR21ENV9jYlpVY21IMWRwa3ZyYkhka2hSYkJXcnNHbGtoa2ZPbjFqMkdkQ3NCd0ZBQW14NTFvdXgwMGdpbWRPLVBNMDF2NS1ZQ2lYLW45U3A0WWdzQkIzYzZsVVpkVjY0SW9Va0kyaFNjU0FacHZ3?oc=5",
+          "published": "Wed, 23 Dec 2026 15:31:00 GMT"
+        },
+        {
+          "title": "Finnish fighter jets shoot down suspected drone flying over Finland's airspace - Audacy",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMkJDc1FfdWZJbmVJS1hhT2pWQnFCcE04UGhlMjdfSF9UOHJIT21fbDJDU2VqNFFfSWZscTlzaE5qeHJRcnZKZnV0dEJ2dUhfQ0hDWXI5RGNZUGctYmRSSzcwOHJGVzdkYnRTVUxTdFVTbHg0Z0dOQ1JCb2lKUmpkSEd1czBrcVJBVzJkMXhMeFFEQXBETE03TUhCTmVfd1k?oc=5",
+          "published": "Wed, 23 Dec 2026 11:52:00 GMT"
+        }
+      ],
+      "videos": [],
+      "evidence": [
+        {
+          "source": "Google Trends",
+          "type": "trending_search",
+          "url": "https://trends.google.com/trending/rss?geo=GB"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRjVqRXlpZm1fRFB3UG1oaU4xaVJfUGluWURKanlmcEY0enRlYlYwSmI1RS1EVmI1WUlDbmdoekZrcE8tVHBJNHlrRkRvdV9tM19sdGRzMnFpUjNCLWN4ZmlRMEhXR2RPblF6bkZ2Y2VHTG9yRUdoaXd2X0ZDR2oxRVgxeHU5ZWFUdEZSek41MDdObE5KektNdjRGLUdMZ1BhSHRWcURVVXJFZw?oc=5"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS28zTjVHcjZ4SWQybDY3X3FhVzE1TVQ3Z0swUkRxTC1MbUhKS2owc1RXUG42RkRMdXVqSDNLRy1TSTJjdzN1ZTZOaVBNOFhLV2JheXFpWTgtSjVaemQyd0tVQnNLMXpyTTBLazRFRXJjSHpVVThmUXc2ZVBGc1pySERCVGpwZWZYNmxWUVNYTmtwUWsxTzNwNFhEdGFQc28?oc=5"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcGtiN29JbjJSeFZfbkdDZEVxU0RCbFhOQmZoNnpiQnZ5WWdKaG9mcWR6ME0yalptWXBOQ2FlYkJzQzljMjg2Z2ROdnpKZkYyT1RHRDhaUWVXVFV1LUVFNTFvdzFPb1JLN24tajVQbTFQX3BjU2k4LXpyYXBvT3hib2N5UU5IRjN4UDQwcE95WEF5VVHSAZgBQVVfeXFMUDhTNDFZNnM0TTRKUm5LanNLWS1SbVNIX21ldjZTMXJiMlU5WVRyZl9QQ190WDRRUU42NWNoNTBGSEpVZk1iNGlRSlNrcnY2M2dUSVRlR3YzMm1XRlkwOEpnektKdFQ0OW9MUnF3YlJPMXRwcVdOOFlIS3JXeFhFU2ZydlpOak5qMzZvcWtWTDdVVGRpX0t2UGk?oc=5"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanhoRTlqOEZKUUx4ZWpYZ2VaOEFCR21ENV9jYlpVY21IMWRwa3ZyYkhka2hSYkJXcnNHbGtoa2ZPbjFqMkdkQ3NCd0ZBQW14NTFvdXgwMGdpbWRPLVBNMDF2NS1ZQ2lYLW45U3A0WWdzQkIzYzZsVVpkVjY0SW9Va0kyaFNjU0FacHZ3?oc=5"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMkJDc1FfdWZJbmVJS1hhT2pWQnFCcE04UGhlMjdfSF9UOHJIT21fbDJDU2VqNFFfSWZscTlzaE5qeHJRcnZKZnV0dEJ2dUhfQ0hDWXI5RGNZUGctYmRSSzcwOHJGVzdkYnRTVUxTdFVTbHg0Z0dOQ1JCb2lKUmpkSEd1czBrcVJBVzJkMXhMeFFEQXBETE03TUhCTmVfd1k?oc=5"
+        }
+      ],
+      "productStatus": "candidate_unverified"
+    }
+  ],
   "sourceStatus": {
     "Google Trends": "reachable",
     "Google News": "supporting_evidence_only",
@@ -10,5 +83,5 @@
     "Facebook": "not_connected",
     "Reddit": "not_connected"
   },
-  "note": "No product candidates found in accessible feeds; check GitHub Actions logs and source availability."
+  "note": "Google Trends candidate searches only. Editorial headlines are never product listings; verified merchant offers required."
 }

@@ -1,6 +1,79 @@
 {
-  "updatedAt": "2026-12-24T09:00:29.881927+00:00",
-  "items": [],
+  "updatedAt": "2026-12-24T17:21:09.148782+00:00",
+  "items": [
+    {
+      "name": "robot",
+      "region": "Canada",
+      "geo": "CA",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS",
+      "url": "https://trends.google.com/trending/rss?geo=CA",
+      "trendThumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw9Tl2DQSP7Z--zOiVcGw15xiBkBJNCWd8Fkaummmy92COQZ_v9cIRaHPyz0A",
+      "trafficType": "approximate_trending_searches",
+      "news": [
+        {
+          "title": "Rainbow Robotics Clears U.S. Security Review, Opening First Humanoid Robot Export Path - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50b0hVY0ZUY1FOVTNyNklHbmhMb3k4NHdhYmEzT1ZYM2czWjZ4ei1rQ01zMHVaTEt3bTJVZC1pb2puc0hBVUFodkNQVVF5VldNc3pwQWFPWWVpbzduaW04Q2hyM1FBNHJReGc5NmZITGo4Q2RaVWc?oc=5",
+          "published": "Thu, 24 Dec 2026 08:26:00 GMT"
+        },
+        {
+          "title": "Europe bets on factory know-how in AI robot race vs US, China - Global Banking & Finance Review",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcWUyUGRlS0poLS1tVDJHYUhORE1mQVNTak9tN040bG9iTXJhczNtVXRFdHgybk5kVzRFbWNHNmtOUzQzTFRLQ1Qxd2lzeTRQdEZsZldLb1NrTnpBREJpU2I1YnRLR29Xa3B0ZG44TkVPNzFZbzFEN09aUF80eFk4TV92bEUtWklNZjVLaUdObUZWbjRMa0NQN2o2LXMwS0FtQ1E?oc=5",
+          "published": "Wed, 23 Dec 2026 05:06:06 GMT"
+        },
+        {
+          "title": "Renesas and robotics startup Atom agree to develop humanoid robot chips - 93.3 The Drive",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUZJR0g5dnVGbzl3emptNDlpNE9jQ2xVaVhzb25MLVphaWdHWFpDcUZaS0J6RVVzcV90TGE4Y3UtTHhKZzN6VTRkNFRXUHluS2JiVmpUbnJzZk1xeTNxbURNR19CMEdlVDBQWVRWUGdCLVFtb3hRM3h1MG9ScUNaOGtNeGVwQTU2UzZ6QnR1cWxqYVB2aGtEYWFnTGdhNUJRZ19iMzFtdUJJMVJza1VXbQ?oc=5",
+          "published": "Thu, 24 Dec 2026 09:11:46 GMT"
+        },
+        {
+          "title": "MOVA Z70 Ultra Roller Complete review: the robot that took floor cleaning off my mind - iTWire",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjF6elJYTW5oX3hIaDhLcmJsSzRmWDk3N21GMnVuZ1lXX01mMENKZEpyUUwyTTVhSDgwNVI5SkRBNlhaZlNOalVrYmV4UF9xYk95bWlMYzlNckw5ZDlCZ21scUpNdUtKblZ6eFBaRmwydklEXzlpMC1VMFRjSnhMZnp5amxXSWowb3MtTDJ5OFBFcUlEWEhrY3YtUTJKQjk5d0VYTmtDdlpicFhVbFdmeF9QV2dVWDFQOXFXTFBYaTZFZw?oc=5",
+          "published": "Thu, 24 Dec 2026 02:50:27 GMT"
+        },
+        {
+          "title": "UUNA TEK iAuto review: The robot I wished existed in school is finally here - MakeUseOf",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sZEkxUU5uREtGV1Rack1Dd1BEeGZwQlpLcllod1hVcVctZ21VbkpncF9ZbTVCdElOVmF1Uk1VSWtKRlQtN0p6WXhLNTdES09DVnRmWVlZZHhqakFHS3RVdFhSQUNPQUE?oc=5",
+          "published": "Tue, 22 Dec 2026 13:30:16 GMT"
+        }
+      ],
+      "videos": [],
+      "evidence": [
+        {
+          "source": "Google Trends",
+          "type": "trending_search",
+          "url": "https://trends.google.com/trending/rss?geo=CA"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50b0hVY0ZUY1FOVTNyNklHbmhMb3k4NHdhYmEzT1ZYM2czWjZ4ei1rQ01zMHVaTEt3bTJVZC1pb2puc0hBVUFodkNQVVF5VldNc3pwQWFPWWVpbzduaW04Q2hyM1FBNHJReGc5NmZITGo4Q2RaVWc?oc=5"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcWUyUGRlS0poLS1tVDJHYUhORE1mQVNTak9tN040bG9iTXJhczNtVXRFdHgybk5kVzRFbWNHNmtOUzQzTFRLQ1Qxd2lzeTRQdEZsZldLb1NrTnpBREJpU2I1YnRLR29Xa3B0ZG44TkVPNzFZbzFEN09aUF80eFk4TV92bEUtWklNZjVLaUdObUZWbjRMa0NQN2o2LXMwS0FtQ1E?oc=5"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUZJR0g5dnVGbzl3emptNDlpNE9jQ2xVaVhzb25MLVphaWdHWFpDcUZaS0J6RVVzcV90TGE4Y3UtTHhKZzN6VTRkNFRXUHluS2JiVmpUbnJzZk1xeTNxbURNR19CMEdlVDBQWVRWUGdCLVFtb3hRM3h1MG9ScUNaOGtNeGVwQTU2UzZ6QnR1cWxqYVB2aGtEYWFnTGdhNUJRZ19iMzFtdUJJMVJza1VXbQ?oc=5"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjF6elJYTW5oX3hIaDhLcmJsSzRmWDk3N21GMnVuZ1lXX01mMENKZEpyUUwyTTVhSDgwNVI5SkRBNlhaZlNOalVrYmV4UF9xYk95bWlMYzlNckw5ZDlCZ21scUpNdUtKblZ6eFBaRmwydklEXzlpMC1VMFRjSnhMZnp5amxXSWowb3MtTDJ5OFBFcUlEWEhrY3YtUTJKQjk5d0VYTmtDdlpicFhVbFdmeF9QV2dVWDFQOXFXTFBYaTZFZw?oc=5"
+        },
+        {
+          "source": "Google News",
+          "type": "news_mention",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sZEkxUU5uREtGV1Rack1Dd1BEeGZwQlpLcllod1hVcVctZ21VbkpncF9ZbTVCdElOVmF1Uk1VSWtKRlQtN0p6WXhLNTdES09DVnRmWVlZZHhqakFHS3RVdFhSQUNPQUE?oc=5"
+        }
+      ],
+      "productStatus": "candidate_unverified"
+    }
+  ],
   "sourceStatus": {
     "Google Trends": "reachable",
     "Google News": "supporting_evidence_only",
@@ -10,5 +83,5 @@
     "Facebook": "not_connected",
     "Reddit": "not_connected"
   },
-  "note": "No product candidates found in accessible feeds; check GitHub Actions logs and source availability."
+  "note": "Google Trends candidate searches only. Editorial headlines are never product listings; verified merchant offers required."
 }

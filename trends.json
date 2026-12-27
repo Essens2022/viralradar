@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-12-27T09:00:21.493105+00:00",
+  "updatedAt": "2026-12-27T17:00:12.540985+00:00",
   "items": [
     {
-      "name": "drone emprit",
-      "region": "Indonezia",
-      "geo": "ID",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 23:40:00 -0800",
+      "name": "drone",
+      "region": "Danemarca",
+      "geo": "DK",
+      "traffic": "1000+",
+      "published": "Sun, 27 Dec 2026 05:30:00 -0800",
       "source": "Google Trends RSS",
-      "url": "https://trends.google.com/trending/rss?geo=ID",
-      "trendThumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3HbMdLoCFQkT6c8e2JyEPZe4w3y1ABb1CZaODoXgfrbopimCtbISEMHEvSoQ",
+      "url": "https://trends.google.com/trending/rss?geo=DK",
+      "trendThumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRjani-Pzn8JOeHO1uPM-6QaBI_GKH_a0yY7qtrQiruNsUxabvgHKj5ZXuaj0",
       "trafficType": "approximate_trending_searches",
       "news": [
         {
-          "title": "How one coder became Indonesia’s misinformation guru - Rest of World",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wQWcwVktSejlLY0dkaTREcWQ4S2phSjJZM25fVlphQjRpX1N0LVhJajhSLXczX0Zub0ZFYmtFbmFCUkJ6dXB3RHkwMkpOQ1hITFl0aA?oc=5",
-          "published": "Wed, 15 Sep 2021 07:00:00 GMT"
+          "title": "Review Synthesizes Deployable and Emerging Intelligent Drone Technologies for Public Safety - Bioengineer.org",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRWc4ZUZKc1dfTDdrNWJrWUlKZjktbjVPSEZMdnhFdXM5WW1aOHI0TjF4ZG00ci01YTRhUEI4N20tdUZmcjBlME1rMl9PajhiQkFZeGJrM1FuWmdNR1NseDdaUGZtSktka3h6MDJ6cTJIMTlIMUpZR3VJMGNCZDk2bjRkLU45VENvbXJRemVzMFVnSkRPSzRiLWtGbVVpZHRYX1VlZ21kbE1qUGh2eTQyRmpob3Y2NGM?oc=5",
+          "published": "Sun, 27 Dec 2026 14:41:05 GMT"
         },
         {
-          "title": "Corona Virus - Drone Emprit Publications",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uRmx1U21iWHhWbWp5OGxaYXp6YmpINkxKVUNrOW5rdjhGQmpXTnkxQ2x3eHdlSWt3cWdfUFdsWkZkOGFRTVM2TGZMZW5RclpGdEpV0gFYQVVfeXFMTjdPRVZOX3pvUjhQM3JlVXF5UDdydFpXOHBGVVhoNjBqLU53S0pTWjAzbU1tV1cyN0lpZm9Cd3RSRGRiUzJWeXI5TGQwZFg3VzFFMlFaRk8xUQ?oc=5",
-          "published": "Mon, 27 Jan 2020 08:00:00 GMT"
+          "title": "Ruko F11PRO 2 Plus Drone Review - CGMagazine",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4LWdwcTNPcEFWUkh6VF91blptQ09WR01RTnh0SkVwZGVBeU5UWS1VOWpxTzAxWXZ4ZHlVN3pWQmExbG9wVGI5TnBjbDV1X0ZOcGliTjVBdzdBWXhWdzVDUEpxNjNWSEptOTRWckZuYlptd3lxNy12Yw?oc=5",
+          "published": "Wed, 23 Dec 2026 20:58:44 GMT"
         },
         {
-          "title": "Explainer: Social media as town square, battleground in Indonesia’s protests - The Jakarta Post",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTnR3TnY4Z3M4MGNGbG0tNkQ3SVlFaWxQWnRHc1BoZDFZRk12RkFBOF9UMnk0MDJ0NVNpUVB3dmJYVFhZM3NxRXpFaWd5b3RtbDRIUWxNa3Y4MWhHRHc5NG83cjJlLWRhakdFMzRxOHM1dkU3RDM5WFgzeTlKZXJmWGw4bFVIVkVaTzBDVEt1cUpXbUE3ZENpaHBjMHd6LVNPdHYyVmhTV2JJRzAzVjZuRHZPUFNGUEc5RWtoSnpWZGVfbGM?oc=5",
-          "published": "Fri, 12 Sep 2025 07:00:00 GMT"
+          "title": "FAA’s Part 108 Drone Rule Clears White House Review - AVweb",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VeHNvR2tEb01WaHViaFpDNnhZelJ0WnlPaVlkZWJUTnJoTU1XNjREWmxsSndjN1pZempVelhmenY2YXJ5WS1mb2laczRjbTI5WFVzdk1fd2Nfc3pqYUFDSlhLN0FRSVpFMGVWMlEwYXlzVVBjR0E?oc=5",
+          "published": "Thu, 24 Dec 2026 16:54:39 GMT"
         },
         {
-          "title": "The threat of cyber troops - Inside Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdWVSZTAybVV0WktrTHlwQkx4ZmhfaE5tRHZEbmduVlh0QmpzYS1BdzR1Qk50MUx0WkZyajhicVlNV1M3TGdVUDR5YmZ1THhuREgtbm9tTWRkWTlGakFVbmo1NF9lUU9IMFpIY01mM2FQOWwweHlHekd1UEpHMXliZWtIVFpfRWhXMjB4VlE1aVVHcDRHaHd3?oc=5",
-          "published": "Wed, 13 Oct 2021 07:00:00 GMT"
+          "title": "A Year Into the FCC Drone Ban: What You Can Still Buy, and What You Might Lose Next - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzJPNGNQd3hTQzBYS2RCWEUwZkwwU1JxN2VlSDdKZ3A0VW03VHBjd2c3NkR4WGxZUTNRTmVuNmpGX3UyOGI3RVlrek1xY3UxelFhUGI2V05fc2NvdEg1YWNVTk02TGozQ2F4bjFoLXVQUU1ta1dwMUtwaHo1S1dUN2IwZERfZUtrUktZVWZNb3lzakstZ0cwZjFUM0N5eVlKMFRZRE1vWQ?oc=5",
+          "published": "Thu, 24 Dec 2026 13:00:20 GMT"
         },
         {
-          "title": "LP3ES: Buzzer Dipakai Elite Politik, Lemahkan Demokrasi RI - CNN Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUGl4Y3BpUVFlT0FRWk9lSkpKY2JZc0REQVN6NDFGdWxFM2N6OWJJM1ZGMWZhOWx0eDZfcFhKTWpNSjJBY3diUmJyeFc0R3k2d3hMSmVUeXhoOHpVSzdCOFBiazlvQXZaLWdfTUZvMWNnd2Q5V0YtTE9ITjdlNlpnX2RzVWRjb3otY1FVZm9WNmxBd3dDejBMdzNlQWNoeTRfUEdtUjduWlNISUhsZERLNjN0NzFuSjMybzY40gHAAUFVX3lxTE90TkMydGN1TXJvZlhLdXRtVXk0bS16OV9mM3dCTzFBTnRMbV9UWWo3MzhzbWNPWEgyMDVHUzFQSGxieTdsakUtbjVSZ1BveHdiY2h0a0tTNzdPcENTNURLNnVJcFZ5bzlpMGlZU296M2ROQ3pIbkRxUjRiakotUk9BTlo1WWlkbFBjbXlVWWlBSldqSXhra1VVZ0wtMWpKMEpTaU40Szk1M21rRWVBc1QxRHpKRWZodzZaSlM2N1htZg?oc=5",
-          "published": "Mon, 01 Nov 2021 07:00:00 GMT"
+          "title": "Christmas Comes Early for the Drone Industry: Part 108 Clears White House Review - Dronelife",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tWDVsODNhbUJsbkpjZDQ1bEtMdERmc2lUOHgxSmczSEpJMy04NWMxdUg5elBhb2I4N3loUGdqaE5MWDJWTUV6VFNvVm42S1Y3T2kxVUkzTnRXZG5QU3puOWJ0R3NKd0tvWmFoS2RzRF9taEhXZWRSZGZRNA?oc=5",
+          "published": "Thu, 24 Dec 2026 14:09:52 GMT"
         }
       ],
       "videos": [],
@@ -43,32 +43,32 @@
         {
           "source": "Google Trends",
           "type": "trending_search",
-          "url": "https://trends.google.com/trending/rss?geo=ID"
+          "url": "https://trends.google.com/trending/rss?geo=DK"
         },
         {
           "source": "Google News",
           "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wQWcwVktSejlLY0dkaTREcWQ4S2phSjJZM25fVlphQjRpX1N0LVhJajhSLXczX0Zub0ZFYmtFbmFCUkJ6dXB3RHkwMkpOQ1hITFl0aA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRWc4ZUZKc1dfTDdrNWJrWUlKZjktbjVPSEZMdnhFdXM5WW1aOHI0TjF4ZG00ci01YTRhUEI4N20tdUZmcjBlME1rMl9PajhiQkFZeGJrM1FuWmdNR1NseDdaUGZtSktka3h6MDJ6cTJIMTlIMUpZR3VJMGNCZDk2bjRkLU45VENvbXJRemVzMFVnSkRPSzRiLWtGbVVpZHRYX1VlZ21kbE1qUGh2eTQyRmpob3Y2NGM?oc=5"
         },
         {
           "source": "Google News",
           "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uRmx1U21iWHhWbWp5OGxaYXp6YmpINkxKVUNrOW5rdjhGQmpXTnkxQ2x3eHdlSWt3cWdfUFdsWkZkOGFRTVM2TGZMZW5RclpGdEpV0gFYQVVfeXFMTjdPRVZOX3pvUjhQM3JlVXF5UDdydFpXOHBGVVhoNjBqLU53S0pTWjAzbU1tV1cyN0lpZm9Cd3RSRGRiUzJWeXI5TGQwZFg3VzFFMlFaRk8xUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4LWdwcTNPcEFWUkh6VF91blptQ09WR01RTnh0SkVwZGVBeU5UWS1VOWpxTzAxWXZ4ZHlVN3pWQmExbG9wVGI5TnBjbDV1X0ZOcGliTjVBdzdBWXhWdzVDUEpxNjNWSEptOTRWckZuYlptd3lxNy12Yw?oc=5"
         },
         {
           "source": "Google News",
           "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTnR3TnY4Z3M4MGNGbG0tNkQ3SVlFaWxQWnRHc1BoZDFZRk12RkFBOF9UMnk0MDJ0NVNpUVB3dmJYVFhZM3NxRXpFaWd5b3RtbDRIUWxNa3Y4MWhHRHc5NG83cjJlLWRhakdFMzRxOHM1dkU3RDM5WFgzeTlKZXJmWGw4bFVIVkVaTzBDVEt1cUpXbUE3ZENpaHBjMHd6LVNPdHYyVmhTV2JJRzAzVjZuRHZPUFNGUEc5RWtoSnpWZGVfbGM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VeHNvR2tEb01WaHViaFpDNnhZelJ0WnlPaVlkZWJUTnJoTU1XNjREWmxsSndjN1pZempVelhmenY2YXJ5WS1mb2laczRjbTI5WFVzdk1fd2Nfc3pqYUFDSlhLN0FRSVpFMGVWMlEwYXlzVVBjR0E?oc=5"
         },
         {
           "source": "Google News",
           "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdWVSZTAybVV0WktrTHlwQkx4ZmhfaE5tRHZEbmduVlh0QmpzYS1BdzR1Qk50MUx0WkZyajhicVlNV1M3TGdVUDR5YmZ1THhuREgtbm9tTWRkWTlGakFVbmo1NF9lUU9IMFpIY01mM2FQOWwweHlHekd1UEpHMXliZWtIVFpfRWhXMjB4VlE1aVVHcDRHaHd3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzJPNGNQd3hTQzBYS2RCWEUwZkwwU1JxN2VlSDdKZ3A0VW03VHBjd2c3NkR4WGxZUTNRTmVuNmpGX3UyOGI3RVlrek1xY3UxelFhUGI2V05fc2NvdEg1YWNVTk02TGozQ2F4bjFoLXVQUU1ta1dwMUtwaHo1S1dUN2IwZERfZUtrUktZVWZNb3lzakstZ0cwZjFUM0N5eVlKMFRZRE1vWQ?oc=5"
         },
         {
           "source": "Google News",
           "type": "news_mention",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUGl4Y3BpUVFlT0FRWk9lSkpKY2JZc0REQVN6NDFGdWxFM2N6OWJJM1ZGMWZhOWx0eDZfcFhKTWpNSjJBY3diUmJyeFc0R3k2d3hMSmVUeXhoOHpVSzdCOFBiazlvQXZaLWdfTUZvMWNnd2Q5V0YtTE9ITjdlNlpnX2RzVWRjb3otY1FVZm9WNmxBd3dDejBMdzNlQWNoeTRfUEdtUjduWlNISUhsZERLNjN0NzFuSjMybzY40gHAAUFVX3lxTE90TkMydGN1TXJvZlhLdXRtVXk0bS16OV9mM3dCTzFBTnRMbV9UWWo3MzhzbWNPWEgyMDVHUzFQSGxieTdsakUtbjVSZ1BveHdiY2h0a0tTNzdPcENTNURLNnVJcFZ5bzlpMGlZU296M2ROQ3pIbkRxUjRiakotUk9BTlo1WWlkbFBjbXlVWWlBSldqSXhra1VVZ0wtMWpKMEpTaU40Szk1M21rRWVBc1QxRHpKRWZodzZaSlM2N1htZg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tWDVsODNhbUJsbkpjZDQ1bEtMdERmc2lUOHgxSmczSEpJMy04NWMxdUg5elBhb2I4N3loUGdqaE5MWDJWTUV6VFNvVm42S1Y3T2kxVUkzTnRXZG5QU3puOWJ0R3NKd0tvWmFoS2RzRF9taEhXZWRSZGZRNA?oc=5"
         }
       ],
       "productStatus": "candidate_unverified"
